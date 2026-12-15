@@ -1,0 +1,4 @@
+profil,ZI-HMM filtré P(R_t|F_t),ZI-HMM prédictif P(R_t|F_t-1),ZI-HMM lissé,ZI-HMM Viterbi,"HMM gaussien Viterbi (hmmlearn, meilleure permutation)"
+large,0.869258,0.829735,0.933864,0.927053,0.595712
+mid,0.858727,0.820402,0.923871,0.915545,0.502833
+small,0.849902,0.813076,0.917477,0.907258,0.464091

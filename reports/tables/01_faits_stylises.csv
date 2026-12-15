@@ -1,0 +1,4 @@
+profil,cours (MAD),jours,volume quotidien moyen (titres),volume quotidien moyen (MAD),barres sans échange (%),fourchette médiane (bps),fourchette p90 (bps),jours avec ≥ 1 barre sans échange (%),part régime Liquide/Normal/Sec (%)
+Grande capitalisation (type MASI 20),520,120,68741.2,3.57583e+07,7.28535,13.5873,26.7465,84.1667,31/45/24
+Capitalisation moyenne,210,120,18600,3.90559e+06,30.4798,55.7715,101.432,100,36/43/21
+Petite capitalisation,85,120,7426.77,631196,52.3737,137.182,254.812,100,35/44/21

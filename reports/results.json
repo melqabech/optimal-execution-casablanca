@@ -1,0 +1,1401 @@
+{
+ "n_test_days": 2000,
+ "fast": false,
+ "faits_stylises": [
+  {
+   "profil": "Grande capitalisation (type MASI 20)",
+   "cours (MAD)": 520.0,
+   "jours": 120,
+   "volume quotidien moyen (titres)": 68741.2,
+   "volume quotidien moyen (MAD)": 35758324.08105604,
+   "barres sans échange (%)": 7.2853535353535355,
+   "fourchette médiane (bps)": 13.587309919825726,
+   "fourchette p90 (bps)": 26.746471515251308,
+   "jours avec ≥ 1 barre sans échange (%)": 84.16666666666667,
+   "part régime Liquide/Normal/Sec (%)": "31/45/24"
+  },
+  {
+   "profil": "Capitalisation moyenne",
+   "cours (MAD)": 210.0,
+   "jours": 120,
+   "volume quotidien moyen (titres)": 18600.016666666666,
+   "volume quotidien moyen (MAD)": 3905591.0756341536,
+   "barres sans échange (%)": 30.47979797979798,
+   "fourchette médiane (bps)": 55.77145055815871,
+   "fourchette p90 (bps)": 101.43207302517803,
+   "jours avec ≥ 1 barre sans échange (%)": 100.0,
+   "part régime Liquide/Normal/Sec (%)": "36/43/21"
+  },
+  {
+   "profil": "Petite capitalisation",
+   "cours (MAD)": 85.0,
+   "jours": 120,
+   "volume quotidien moyen (titres)": 7426.775,
+   "volume quotidien moyen (MAD)": 631196.025744457,
+   "barres sans échange (%)": 52.37373737373737,
+   "fourchette médiane (bps)": 137.18189768785766,
+   "fourchette p90 (bps)": 254.8117978900573,
+   "jours avec ≥ 1 barre sans échange (%)": 100.0,
+   "part régime Liquide/Normal/Sec (%)": "35/44/21"
+  }
+ ],
+ "bic_best_K": {
+  "large": 3,
+  "mid": 3,
+  "small": 3
+ },
+ "precision_regimes": [
+  {
+   "profil": "large",
+   "ZI-HMM filtré P(R_t|F_t)": 0.8692575757575758,
+   "ZI-HMM prédictif P(R_t|F_t-1)": 0.8297348484848485,
+   "ZI-HMM lissé": 0.9338636363636363,
+   "ZI-HMM Viterbi": 0.9270530303030303,
+   "HMM gaussien Viterbi (hmmlearn, meilleure permutation)": 0.5957121212121212
+  },
+  {
+   "profil": "mid",
+   "ZI-HMM filtré P(R_t|F_t)": 0.8587272727272727,
+   "ZI-HMM prédictif P(R_t|F_t-1)": 0.8204015151515152,
+   "ZI-HMM lissé": 0.9238712121212121,
+   "ZI-HMM Viterbi": 0.9155454545454546,
+   "HMM gaussien Viterbi (hmmlearn, meilleure permutation)": 0.5028333333333334
+  },
+  {
+   "profil": "small",
+   "ZI-HMM filtré P(R_t|F_t)": 0.8499015151515151,
+   "ZI-HMM prédictif P(R_t|F_t-1)": 0.8130757575757576,
+   "ZI-HMM lissé": 0.9174772727272728,
+   "ZI-HMM Viterbi": 0.9072575757575757,
+   "HMM gaussien Viterbi (hmmlearn, meilleure permutation)": 0.4640909090909091
+  }
+ ],
+ "backtest": [
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 15.636073003747802,
+   "IS écart-type (bps)": 76.59826940822438,
+   "CVaR 95 % (bps)": 174.67285049382983,
+   "fourchette (bps)": 7.755257211538461,
+   "impact (bps)": 2.252414413677083,
+   "décote blocs (bps)": 1.0376328781118658,
+   "résidu en blocs (%)": 0.6918500000000001,
+   "jours avec résidu (%)": 17.349999999999998
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 16.93402138082902,
+   "IS écart-type (bps)": 73.42271141881636,
+   "CVaR 95 % (bps)": 168.47763476926528,
+   "fourchette (bps)": 7.7340714743589745,
+   "impact (bps)": 2.2964844221458334,
+   "décote blocs (bps)": 2.1595572821432167,
+   "résidu en blocs (%)": 1.4400166666666667,
+   "jours avec résidu (%)": 28.95
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 14.925081613821773,
+   "IS écart-type (bps)": 61.890128189777215,
+   "CVaR 95 % (bps)": 145.35825528193868,
+   "fourchette (bps)": 7.7750246794871805,
+   "impact (bps)": 2.53209361728125,
+   "décote blocs (bps)": 0.21381580177426565,
+   "résidu en blocs (%)": 0.14261666666666667,
+   "jours avec résidu (%)": 8.5
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 14.381900945594277,
+   "IS écart-type (bps)": 64.2081143486621,
+   "CVaR 95 % (bps)": 152.1887687752987,
+   "fourchette (bps)": 7.6133056089743585,
+   "impact (bps)": 1.679413161364583,
+   "décote blocs (bps)": 0.5048400838046998,
+   "résidu en blocs (%)": 0.3372166666666667,
+   "jours avec résidu (%)": 4.35
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 14.115230279905747,
+   "IS écart-type (bps)": 59.109261021131914,
+   "CVaR 95 % (bps)": 148.12268948765842,
+   "fourchette (bps)": 7.337765224358974,
+   "impact (bps)": 1.7518464544166663,
+   "décote blocs (bps)": 0.3431387444889383,
+   "résidu en blocs (%)": 0.22926666666666665,
+   "jours avec résidu (%)": 1.95
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 13.953916810699692,
+   "IS écart-type (bps)": 58.69602932586529,
+   "CVaR 95 % (bps)": 148.715082658422,
+   "fourchette (bps)": 7.217301282051282,
+   "impact (bps)": 1.6838572265624998,
+   "décote blocs (bps)": 0.366485078989425,
+   "résidu en blocs (%)": 0.24493333333333334,
+   "jours avec résidu (%)": 2.0
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 26.723330974819593,
+   "IS écart-type (bps)": 82.91016611496295,
+   "CVaR 95 % (bps)": 207.95673935199,
+   "fourchette (bps)": 7.118502243589744,
+   "impact (bps)": 3.4986191163229168,
+   "décote blocs (bps)": 6.6427222823794105,
+   "résidu en blocs (%)": 4.436383333333334,
+   "jours avec résidu (%)": 36.3
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 28.071328839443964,
+   "IS écart-type (bps)": 79.23237403753903,
+   "CVaR 95 % (bps)": 198.96629759663833,
+   "fourchette (bps)": 7.090739102564103,
+   "impact (bps)": 3.5483170137135422,
+   "décote blocs (bps)": 7.971270748621692,
+   "résidu en blocs (%)": 5.322941666666668,
+   "jours avec résidu (%)": 52.5
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 23.52685799111016,
+   "IS écart-type (bps)": 70.00878468085183,
+   "CVaR 95 % (bps)": 180.62936255055698,
+   "fourchette (bps)": 7.274917548076924,
+   "impact (bps)": 3.922572717364584,
+   "décote blocs (bps)": 3.0922253364372403,
+   "résidu en blocs (%)": 2.0656333333333334,
+   "jours avec résidu (%)": 19.5
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 23.49715956246478,
+   "IS écart-type (bps)": 70.73095863047023,
+   "CVaR 95 % (bps)": 183.90927686885684,
+   "fourchette (bps)": 7.196142067307692,
+   "impact (bps)": 3.1505898769010416,
+   "décote blocs (bps)": 3.5785419158354035,
+   "résidu en blocs (%)": 2.390258333333333,
+   "jours avec résidu (%)": 16.2
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 22.915009000519458,
+   "IS écart-type (bps)": 64.07810444722915,
+   "CVaR 95 % (bps)": 175.49448448675116,
+   "fourchette (bps)": 7.1198901442307685,
+   "impact (bps)": 3.7499816862291673,
+   "décote blocs (bps)": 2.406837087947474,
+   "résidu en blocs (%)": 1.6086833333333335,
+   "jours avec résidu (%)": 8.799999999999999
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 22.764206815757287,
+   "IS écart-type (bps)": 64.17909585098367,
+   "CVaR 95 % (bps)": 176.4829240883484,
+   "fourchette (bps)": 7.053551121794872,
+   "impact (bps)": 3.444018403088542,
+   "décote blocs (bps)": 2.6773904805238162,
+   "résidu en blocs (%)": 1.7890416666666664,
+   "jours avec résidu (%)": 9.35
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 55.431203001329514,
+   "IS écart-type (bps)": 93.88431015781929,
+   "CVaR 95 % (bps)": 269.1748178922411,
+   "fourchette (bps)": 5.794893509615385,
+   "impact (bps)": 4.552857899791666,
+   "décote blocs (bps)": 26.915865181982657,
+   "résidu en blocs (%)": 17.99412916666667,
+   "jours avec résidu (%)": 74.25
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 54.6795669141496,
+   "IS écart-type (bps)": 89.95325991388341,
+   "CVaR 95 % (bps)": 260.94498865081897,
+   "fourchette (bps)": 5.872292988782052,
+   "impact (bps)": 4.655893725312501,
+   "décote blocs (bps)": 25.78814414511217,
+   "résidu en blocs (%)": 17.24050833333333,
+   "jours avec résidu (%)": 84.5
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 49.67151520894113,
+   "IS écart-type (bps)": 86.42377809480098,
+   "CVaR 95 % (bps)": 256.10038799543725,
+   "fourchette (bps)": 6.110484254807692,
+   "impact (bps)": 5.2830723892031255,
+   "décote blocs (bps)": 19.616638658057237,
+   "résidu en blocs (%)": 13.116262500000001,
+   "jours avec résidu (%)": 55.05
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 49.00553631845692,
+   "IS écart-type (bps)": 84.1454284858978,
+   "CVaR 95 % (bps)": 252.8602164561786,
+   "fourchette (bps)": 6.119438020833333,
+   "impact (bps)": 5.050952163812501,
+   "décote blocs (bps)": 19.06209531654345,
+   "résidu en blocs (%)": 12.745254166666665,
+   "jours avec résidu (%)": 50.24999999999999
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 48.34719487725956,
+   "IS écart-type (bps)": 82.82187611182097,
+   "CVaR 95 % (bps)": 251.40395365588066,
+   "fourchette (bps)": 6.149505488782052,
+   "impact (bps)": 5.6620400750833335,
+   "décote blocs (bps)": 17.715944051426078,
+   "résidu en blocs (%)": 11.8459375,
+   "jours avec résidu (%)": 44.800000000000004
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 49.14042819992201,
+   "IS écart-type (bps)": 84.03537280625422,
+   "CVaR 95 % (bps)": 254.9463371428329,
+   "fourchette (bps)": 6.036725000000001,
+   "impact (bps)": 4.763501178018228,
+   "décote blocs (bps)": 19.49509661409763,
+   "résidu en blocs (%)": 13.035354166666668,
+   "jours avec résidu (%)": 47.85
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 72.40296038251125,
+   "IS écart-type (bps)": 111.55831589809885,
+   "CVaR 95 % (bps)": 319.6757019211061,
+   "fourchette (bps)": 30.08660634920635,
+   "impact (bps)": 16.41246048933333,
+   "décote blocs (bps)": 7.983992640365402,
+   "résidu en blocs (%)": 2.6754000000000002,
+   "jours avec résidu (%)": 39.75
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 74.99014124246709,
+   "IS écart-type (bps)": 107.11357160171426,
+   "CVaR 95 % (bps)": 309.9063932264003,
+   "fourchette (bps)": 29.797630158730158,
+   "impact (bps)": 16.237759281333332,
+   "décote blocs (bps)": 11.230767604964981,
+   "résidu en blocs (%)": 3.7612666666666663,
+   "jours avec résidu (%)": 45.85
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 70.04183377316865,
+   "IS écart-type (bps)": 92.20364365938005,
+   "CVaR 95 % (bps)": 284.6838377240568,
+   "fourchette (bps)": 30.489820634920637,
+   "impact (bps)": 18.1925392,
+   "décote blocs (bps)": 3.307311555813632,
+   "résidu en blocs (%)": 1.1090666666666666,
+   "jours avec résidu (%)": 35.65
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 63.14144450491957,
+   "IS écart-type (bps)": 96.72546077685817,
+   "CVaR 95 % (bps)": 290.9203147668702,
+   "fourchette (bps)": 29.34626190476191,
+   "impact (bps)": 9.838969022666666,
+   "décote blocs (bps)": 5.23840343465321,
+   "résidu en blocs (%)": 1.7574,
+   "jours avec résidu (%)": 13.750000000000002
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 60.92497820645093,
+   "IS écart-type (bps)": 91.13323574450206,
+   "CVaR 95 % (bps)": 286.8247542293436,
+   "fourchette (bps)": 28.456339682539685,
+   "impact (bps)": 9.133147752666668,
+   "décote blocs (bps)": 4.428636852255527,
+   "résidu en blocs (%)": 1.4855333333333334,
+   "jours avec résidu (%)": 8.649999999999999
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 60.05122444664348,
+   "IS écart-type (bps)": 87.89397022525594,
+   "CVaR 95 % (bps)": 281.2801026378113,
+   "fourchette (bps)": 27.98355873015873,
+   "impact (bps)": 8.928583004,
+   "décote blocs (bps)": 4.246706549810121,
+   "résidu en blocs (%)": 1.4244,
+   "jours avec résidu (%)": 7.35
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 107.44399296502621,
+   "IS écart-type (bps)": 122.98023591095524,
+   "CVaR 95 % (bps)": 399.8156992615204,
+   "fourchette (bps)": 27.710713492063494,
+   "impact (bps)": 23.663329103333332,
+   "décote blocs (bps)": 19.908525299838193,
+   "résidu en blocs (%)": 6.6798,
+   "jours avec résidu (%)": 52.349999999999994
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 110.23794815266764,
+   "IS écart-type (bps)": 117.70426529021931,
+   "CVaR 95 % (bps)": 387.0554599152905,
+   "fourchette (bps)": 27.51126984126984,
+   "impact (bps)": 23.66602763066667,
+   "décote blocs (bps)": 23.057763100175084,
+   "résidu en blocs (%)": 7.7359333333333336,
+   "jours avec résidu (%)": 62.949999999999996
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 102.01573320354451,
+   "IS écart-type (bps)": 107.07563313053619,
+   "CVaR 95 % (bps)": 375.81312634687754,
+   "fourchette (bps)": 28.45566746031746,
+   "impact (bps)": 25.982797140666666,
+   "décote blocs (bps)": 11.182571814209425,
+   "résidu en blocs (%)": 3.7537333333333334,
+   "jours avec résidu (%)": 42.05
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 96.55149918749409,
+   "IS écart-type (bps)": 106.42879347523656,
+   "CVaR 95 % (bps)": 364.25200519554454,
+   "fourchette (bps)": 27.8870880952381,
+   "impact (bps)": 18.153529034666665,
+   "décote blocs (bps)": 13.377980862744652,
+   "résidu en blocs (%)": 4.489866666666667,
+   "jours avec résidu (%)": 25.55
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 93.71407692289675,
+   "IS écart-type (bps)": 101.3456916014207,
+   "CVaR 95 % (bps)": 358.0033017277677,
+   "fourchette (bps)": 27.343296825396823,
+   "impact (bps)": 16.399041035666666,
+   "décote blocs (bps)": 12.709975964410196,
+   "résidu en blocs (%)": 4.264966666666667,
+   "jours avec résidu (%)": 19.6
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 92.72440066319145,
+   "IS écart-type (bps)": 99.22979458390634,
+   "CVaR 95 % (bps)": 354.755726047422,
+   "fourchette (bps)": 27.03607301587302,
+   "impact (bps)": 15.947276506333333,
+   "décote blocs (bps)": 12.35291559733655,
+   "résidu en blocs (%)": 4.1453,
+   "jours avec résidu (%)": 17.599999999999998
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 180.8526566888947,
+   "IS écart-type (bps)": 134.6207138935353,
+   "CVaR 95 % (bps)": 498.9906460146682,
+   "fourchette (bps)": 22.343228174603176,
+   "impact (bps)": 27.416171702333333,
+   "décote blocs (bps)": 62.7732263064532,
+   "résidu en blocs (%)": 21.119366666666668,
+   "jours avec résidu (%)": 80.85
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 180.22572113430988,
+   "IS écart-type (bps)": 130.26956357025304,
+   "CVaR 95 % (bps)": 493.7765461367228,
+   "fourchette (bps)": 22.608960714285715,
+   "impact (bps)": 27.756873164166667,
+   "décote blocs (bps)": 60.65901800093776,
+   "résidu en blocs (%)": 20.41961666666667,
+   "jours avec résidu (%)": 88.05
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 172.01677047260793,
+   "IS écart-type (bps)": 126.04304743482167,
+   "CVaR 95 % (bps)": 489.2684617568238,
+   "fourchette (bps)": 23.685236904761908,
+   "impact (bps)": 31.121730946166668,
+   "décote blocs (bps)": 47.21674473565158,
+   "résidu en blocs (%)": 15.888283333333332,
+   "jours avec résidu (%)": 67.65
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 168.66600648643112,
+   "IS écart-type (bps)": 122.47839839367761,
+   "CVaR 95 % (bps)": 477.7493184922795,
+   "fourchette (bps)": 23.699089682539682,
+   "impact (bps)": 27.53316369833333,
+   "décote blocs (bps)": 46.60140301348139,
+   "résidu en blocs (%)": 15.685116666666667,
+   "jours avec résidu (%)": 57.4
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 166.74391304834748,
+   "IS écart-type (bps)": 120.94810703908152,
+   "CVaR 95 % (bps)": 473.23700197513267,
+   "fourchette (bps)": 23.569631746031742,
+   "impact (bps)": 26.607712413333328,
+   "décote blocs (bps)": 45.93869930779797,
+   "résidu en blocs (%)": 15.459133333333332,
+   "jours avec résidu (%)": 54.800000000000004
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 165.0887717611851,
+   "IS écart-type (bps)": 120.50503048639723,
+   "CVaR 95 % (bps)": 471.426305799328,
+   "fourchette (bps)": 23.15057023809524,
+   "impact (bps)": 23.31980079183333,
+   "décote blocs (bps)": 48.239067363418656,
+   "résidu en blocs (%)": 16.23225,
+   "jours avec résidu (%)": 54.900000000000006
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 197.31591568916923,
+   "IS écart-type (bps)": 174.90290292007344,
+   "CVaR 95 % (bps)": 632.8211639574779,
+   "fourchette (bps)": 71.28236764705882,
+   "impact (bps)": 57.73484784375002,
+   "décote blocs (bps)": 24.71079499634266,
+   "résidu en blocs (%)": 4.977666666666667,
+   "jours avec résidu (%)": 59.699999999999996
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 203.30821577370773,
+   "IS écart-type (bps)": 166.25554801360437,
+   "CVaR 95 % (bps)": 608.7392396786307,
+   "fourchette (bps)": 69.95217941176469,
+   "impact (bps)": 55.69482565625002,
+   "décote blocs (bps)": 34.22837684185493,
+   "résidu en blocs (%)": 6.897,
+   "jours avec résidu (%)": 63.5
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 195.0488306825401,
+   "IS écart-type (bps)": 155.56430920613852,
+   "CVaR 95 % (bps)": 611.3982575591348,
+   "fourchette (bps)": 73.17636960784314,
+   "impact (bps)": 65.56444056250001,
+   "décote blocs (bps)": 12.210216977510397,
+   "résidu en blocs (%)": 2.461333333333333,
+   "jours avec résidu (%)": 56.85
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 163.21041358197778,
+   "IS écart-type (bps)": 145.7136258436186,
+   "CVaR 95 % (bps)": 536.3213447814014,
+   "fourchette (bps)": 70.27641078431373,
+   "impact (bps)": 33.55867304166667,
+   "décote blocs (bps)": 14.732702822069546,
+   "résidu en blocs (%)": 2.9645,
+   "jours avec résidu (%)": 19.5
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 153.46112897859524,
+   "IS écart-type (bps)": 134.20829667572528,
+   "CVaR 95 % (bps)": 500.1307338563585,
+   "fourchette (bps)": 67.42627058823528,
+   "impact (bps)": 25.473048104166672,
+   "décote blocs (bps)": 16.361897419574778,
+   "résidu en blocs (%)": 3.288,
+   "jours avec résidu (%)": 16.05
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 150.82993915143277,
+   "IS écart-type (bps)": 129.73365357335172,
+   "CVaR 95 % (bps)": 490.31161179546666,
+   "fourchette (bps)": 66.47936274509804,
+   "impact (bps)": 24.983337270833335,
+   "décote blocs (bps)": 15.14802214158787,
+   "résidu en blocs (%)": 3.0446666666666666,
+   "jours avec résidu (%)": 13.55
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 286.01426218611806,
+   "IS écart-type (bps)": 209.93167376875556,
+   "CVaR 95 % (bps)": 848.4850113121495,
+   "fourchette (bps)": 65.99771960784314,
+   "impact (bps)": 86.48070520833333,
+   "décote blocs (bps)": 46.05640246719924,
+   "résidu en blocs (%)": 9.34675,
+   "jours avec résidu (%)": 68.35
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 290.5410009674858,
+   "IS écart-type (bps)": 196.2638582785097,
+   "CVaR 95 % (bps)": 798.1348751442605,
+   "fourchette (bps)": 65.11747058823529,
+   "impact (bps)": 83.7399316875,
+   "décote blocs (bps)": 53.69106615944742,
+   "résidu en blocs (%)": 10.9035,
+   "jours avec résidu (%)": 73.9
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 280.1492519133248,
+   "IS écart-type (bps)": 195.2337003627011,
+   "CVaR 95 % (bps)": 834.5862630407703,
+   "fourchette (bps)": 68.7838431372549,
+   "impact (bps)": 97.02719697916667,
+   "décote blocs (bps)": 26.138780808590504,
+   "résidu en blocs (%)": 5.3095,
+   "jours avec résidu (%)": 61.6
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 247.00351839789954,
+   "IS écart-type (bps)": 163.23755515498314,
+   "CVaR 95 % (bps)": 679.4364316477524,
+   "fourchette (bps)": 66.86477794117648,
+   "impact (bps)": 59.84862400000001,
+   "décote blocs (bps)": 30.49129022406329,
+   "résidu en blocs (%)": 6.18675,
+   "jours avec résidu (%)": 34.1
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 232.87809234332,
+   "IS écart-type (bps)": 149.55192153874364,
+   "CVaR 95 % (bps)": 623.4140636879599,
+   "fourchette (bps)": 64.14423578431374,
+   "impact (bps)": 44.77943502083333,
+   "décote blocs (bps)": 35.41067312406599,
+   "résidu en blocs (%)": 7.167166666666667,
+   "jours avec résidu (%)": 31.2
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 228.83605697736445,
+   "IS écart-type (bps)": 145.09360192189703,
+   "CVaR 95 % (bps)": 611.8297334561122,
+   "fourchette (bps)": 63.508603431372556,
+   "impact (bps)": 43.10923346354167,
+   "décote blocs (bps)": 33.90236299595835,
+   "résidu en blocs (%)": 6.860666666666667,
+   "jours avec résidu (%)": 29.099999999999998
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "stratégie": "TWAP",
+   "IS moyen (bps)": 434.29458614667624,
+   "IS écart-type (bps)": 220.7270745029699,
+   "CVaR 95 % (bps)": 1006.5813870194721,
+   "fourchette (bps)": 53.24553897058824,
+   "impact (bps)": 99.78414565625,
+   "décote blocs (bps)": 116.55839660341307,
+   "résidu en blocs (%)": 23.880625,
+   "jours avec résidu (%)": 87.35000000000001
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "stratégie": "VWAP",
+   "IS moyen (bps)": 435.526164488598,
+   "IS écart-type (bps)": 212.04977643206672,
+   "CVaR 95 % (bps)": 984.33873166608,
+   "fourchette (bps)": 53.717965196078424,
+   "impact (bps)": 100.38497502343752,
+   "décote blocs (bps)": 114.6229213779945,
+   "résidu en blocs (%)": 23.514375,
+   "jours avec résidu (%)": 90.7
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC classique",
+   "IS moyen (bps)": 427.60841706959235,
+   "IS écart-type (bps)": 210.92358456634813,
+   "CVaR 95 % (bps)": 987.469475033232,
+   "fourchette (bps)": 56.89676397058824,
+   "impact (bps)": 112.85779424218752,
+   "décote blocs (bps)": 89.54812369557746,
+   "résidu en blocs (%)": 18.368125,
+   "jours avec résidu (%)": 80.15
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC illiquide",
+   "IS moyen (bps)": 405.73131631833394,
+   "IS écart-type (bps)": 181.50434737897345,
+   "CVaR 95 % (bps)": 848.221849884684,
+   "fourchette (bps)": 56.00292671568628,
+   "impact (bps)": 86.29344453125,
+   "décote blocs (bps)": 93.5282544983527,
+   "résidu en blocs (%)": 19.179166666666664,
+   "jours avec résidu (%)": 69.89999999999999
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "stratégie": "AC-HMM",
+   "IS moyen (bps)": 389.98091765019865,
+   "IS écart-type (bps)": 172.24330753845427,
+   "CVaR 95 % (bps)": 808.8415558269693,
+   "fourchette (bps)": 53.97231397058823,
+   "impact (bps)": 67.5329545859375,
+   "décote blocs (bps)": 100.90006846308468,
+   "résidu en blocs (%)": 20.658458333333332,
+   "jours avec résidu (%)": 69.6
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "stratégie": "Oracle",
+   "IS moyen (bps)": 383.0762561023142,
+   "IS écart-type (bps)": 167.8507283433584,
+   "CVaR 95 % (bps)": 788.9955077088271,
+   "fourchette (bps)": 53.27686862745098,
+   "impact (bps)": 61.76573986458334,
+   "décote blocs (bps)": 101.38391555853285,
+   "résidu en blocs (%)": 20.746166666666667,
+   "jours avec résidu (%)": 66.85
+  }
+ ],
+ "valeur_information": [
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "gain AC illiquide vs AC classique (bps)": 0.543180668227496,
+   "gain AC-HMM vs AC illiquide (bps)": 0.2666706656885296,
+   "gain Oracle vs AC illiquide (bps)": 0.42798413489458476,
+   "part du gain oracle captée (%)": NaN,
+   "gain AC-HMM vs TWAP (%)": 9.726500531671377
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "gain AC illiquide vs AC classique (bps)": 0.029698428645378527,
+   "gain AC-HMM vs AC illiquide (bps)": 0.5821505619453227,
+   "gain Oracle vs AC illiquide (bps)": 0.7329527467074932,
+   "part du gain oracle captée (%)": NaN,
+   "gain AC-HMM vs TWAP (%)": 14.25092544746228
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "gain AC illiquide vs AC classique (bps)": 0.6659788904842117,
+   "gain AC-HMM vs AC illiquide (bps)": 0.6583414411973578,
+   "gain Oracle vs AC illiquide (bps)": -0.13489188146509434,
+   "part du gain oracle captée (%)": NaN,
+   "gain AC-HMM vs TWAP (%)": 12.779820282630423
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "gain AC illiquide vs AC classique (bps)": 6.900389268249079,
+   "gain AC-HMM vs AC illiquide (bps)": 2.2164662984686387,
+   "gain Oracle vs AC illiquide (bps)": 3.0902200582760884,
+   "part du gain oracle captée (%)": 71.72519292056883,
+   "gain AC-HMM vs TWAP (%)": 15.85291832740143
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "gain AC illiquide vs AC classique (bps)": 5.464234016050426,
+   "gain AC-HMM vs AC illiquide (bps)": 2.837422264597336,
+   "gain Oracle vs AC illiquide (bps)": 3.8270985243026416,
+   "part du gain oracle captée (%)": 74.1402983638724,
+   "gain AC-HMM vs TWAP (%)": 12.778672556034515
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "gain AC illiquide vs AC classique (bps)": 3.3507639861768155,
+   "gain AC-HMM vs AC illiquide (bps)": 1.9220934380836354,
+   "gain Oracle vs AC illiquide (bps)": 3.5772347252460293,
+   "part du gain oracle captée (%)": 53.73126411075641,
+   "gain AC-HMM vs TWAP (%)": 7.801236597158366
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "gain AC illiquide vs AC classique (bps)": 31.83841710056234,
+   "gain AC-HMM vs AC illiquide (bps)": 9.749284603382534,
+   "gain Oracle vs AC illiquide (bps)": 12.380474430545007,
+   "part du gain oracle captée (%)": 78.74726173117548,
+   "gain AC-HMM vs TWAP (%)": 22.22567123255187
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "gain AC illiquide vs AC classique (bps)": 33.14573351542526,
+   "gain AC-HMM vs AC illiquide (bps)": 14.125426054579549,
+   "gain Oracle vs AC illiquide (bps)": 18.16746142053509,
+   "part du gain oracle captée (%)": 77.75123737768482,
+   "gain AC-HMM vs TWAP (%)": 18.57815391325513
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "gain AC illiquide vs AC classique (bps)": 21.87710075125841,
+   "gain AC-HMM vs AC illiquide (bps)": 15.75039866813529,
+   "gain Oracle vs AC illiquide (bps)": 22.655060216019763,
+   "part du gain oracle captée (%)": 69.52265197246277,
+   "gain AC-HMM vs TWAP (%)": 10.203596800424156
+  }
+ ],
+ "tests_apparies": [
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -1.520842723842057,
+   "ic_bas": -2.8584836201119836,
+   "ic_haut": -0.18320182757213055,
+   "t": -2.228439446672627
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -0.8098513339160269,
+   "ic_bas": -1.520123867839696,
+   "ic_haut": -0.09957879999235775,
+   "t": -2.234788111130869
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -0.2666706656885299,
+   "ic_bas": -0.889130808006465,
+   "ic_haut": 0.35578947662940524,
+   "t": -0.8396915227425937
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 0.16131346920605547,
+   "ic_bas": -0.03262153511111254,
+   "ic_haut": 0.3552484735232235,
+   "t": 1.6303111486092843
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -3.8083219743001324,
+   "ic_bas": -5.2171340241304875,
+   "ic_haut": -2.399509924469777,
+   "t": -5.298301551670492
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -0.6118489905907015,
+   "ic_bas": -1.2705636288583038,
+   "ic_haut": 0.04686564767690082,
+   "t": -1.8205516499704553
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -0.5821505619453216,
+   "ic_bas": -1.1980161977792378,
+   "ic_haut": 0.03371507388859485,
+   "t": -1.8527013605294476
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 0.15080218476217155,
+   "ic_bas": 0.028112131496240214,
+   "ic_haut": 0.2734922380281029,
+   "t": 2.4090973495072316
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -7.084008124069957,
+   "ic_bas": -8.219688919698157,
+   "ic_haut": -5.948327328441757,
+   "t": -12.22584372001892
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -1.3243203316815653,
+   "ic_bas": -1.8862507263799364,
+   "ic_haut": -0.7623899369831941,
+   "t": -4.619198168643558
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -0.6583414411973588,
+   "ic_bas": -0.9095154757079251,
+   "ic_haut": -0.4071674066867926,
+   "t": -5.137271562568868
+  },
+  {
+   "profil": "large",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": -0.7932333226624513,
+   "ic_bas": -0.9777485625524026,
+   "ic_haut": -0.6087180827725,
+   "t": -8.426064499310094
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -11.477982176060326,
+   "ic_bas": -13.446670650554392,
+   "ic_haut": -9.50929370156626,
+   "t": -11.427326037889111
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -9.116855566717724,
+   "ic_bas": -10.40027037754525,
+   "ic_haut": -7.833440755890201,
+   "t": -13.923040906193913
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -2.216466298468643,
+   "ic_bas": -3.09038491446999,
+   "ic_haut": -1.3425476824672962,
+   "t": -4.97102804020351
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 0.8737537598074487,
+   "ic_bas": 0.4539247283225616,
+   "ic_haut": 1.2935827912923359,
+   "t": 4.079178048181852
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -13.729916042129465,
+   "ic_bas": -15.682573648411948,
+   "ic_haut": -11.777258435846983,
+   "t": -13.781543346868105
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -8.301656280647764,
+   "ic_bas": -9.461994510022373,
+   "ic_haut": -7.141318051273155,
+   "t": -14.022847733664149
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -2.8374222645973406,
+   "ic_bas": -3.5813525375525854,
+   "ic_haut": -2.0934919916420958,
+   "t": -7.475630231471118
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 0.989676259705294,
+   "ic_bas": 0.6583397744351049,
+   "ic_haut": 1.3210127449754832,
+   "t": 5.854367252796173
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -14.10874364054722,
+   "ic_bas": -15.747983109940625,
+   "ic_haut": -12.469504171153813,
+   "t": -16.869492256494706
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -5.272857424260463,
+   "ic_bas": -6.183407420314981,
+   "ic_haut": -4.362307428205946,
+   "t": -11.350063803560472
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -1.922093438083645,
+   "ic_bas": -2.3788528356514407,
+   "ic_haut": -1.4653340405158493,
+   "t": -8.24789409633279
+  },
+  {
+   "profil": "mid",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 1.655141287162401,
+   "ic_bas": 1.3276138341937593,
+   "ic_haut": 1.9826687401310426,
+   "t": 9.904748116332415
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -43.85478671057397,
+   "ic_bas": -47.46967246293281,
+   "ic_haut": -40.239900958215124,
+   "t": -23.778173873582563
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -41.58770170394484,
+   "ic_bas": -44.89863346119531,
+   "ic_haut": -38.276769946694365,
+   "t": -24.619020057188557
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -9.749284603382508,
+   "ic_bas": -11.241217114973303,
+   "ic_haut": -8.257352091791713,
+   "t": -12.807950543456489
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 5.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 2.6311898271624843,
+   "ic_bas": 1.9901543839516265,
+   "ic_haut": 3.272225270373342,
+   "t": 8.045002996101289
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -53.13616984279806,
+   "ic_bas": -58.268027127153566,
+   "ic_haut": -48.00431255844256,
+   "t": -20.294191190658523
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -47.27115957000486,
+   "ic_bas": -52.106454769133315,
+   "ic_haut": -42.43586437087641,
+   "t": -19.161492513199544
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -14.125426054579568,
+   "ic_bas": -15.825620866786375,
+   "ic_haut": -12.425231242372762,
+   "t": -16.283919271016067
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 10.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 4.042035365955557,
+   "ic_bas": 3.4065194873288847,
+   "ic_haut": 4.677551244582229,
+   "t": 12.466076118181185
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − TWAP",
+   "diff": -44.313668496477526,
+   "ic_bas": -49.462674308548785,
+   "ic_haut": -39.16466268440627,
+   "t": -16.868264170429704
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − AC classique",
+   "diff": -37.6274994193937,
+   "ic_bas": -42.360843339874265,
+   "ic_haut": -32.894155498913136,
+   "t": -15.580929698115837
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − AC illiquide",
+   "diff": -15.750398668135297,
+   "ic_bas": -17.516909998935745,
+   "ic_haut": -13.98388733733485,
+   "t": -17.47556375738439
+  },
+  {
+   "profil": "small",
+   "taille (% ADV)": 20.0,
+   "comparaison": "AC-HMM − Oracle",
+   "diff": 6.904661547884505,
+   "ic_bas": 6.009691002608658,
+   "ic_haut": 7.799632093160351,
+   "t": 15.12132070188127
+  }
+ ],
+ "frontiere": [
+  {
+   "kappaT": 0.25,
+   "stratégie": "AC classique",
+   "IS moyen": 107.2331840175995,
+   "IS écart-type": 122.51259018252291
+  },
+  {
+   "kappaT": 0.25,
+   "stratégie": "AC illiquide",
+   "IS moyen": 98.44093727964983,
+   "IS écart-type": 113.95094621744208
+  },
+  {
+   "kappaT": 0.25,
+   "stratégie": "AC-HMM",
+   "IS moyen": 93.81184767413436,
+   "IS écart-type": 105.16795214800335
+  },
+  {
+   "kappaT": 0.5,
+   "stratégie": "AC classique",
+   "IS moyen": 106.61903410944234,
+   "IS écart-type": 121.16992404440555
+  },
+  {
+   "kappaT": 0.5,
+   "stratégie": "AC illiquide",
+   "IS moyen": 98.25020608599422,
+   "IS écart-type": 113.31017818120354
+  },
+  {
+   "kappaT": 0.5,
+   "stratégie": "AC-HMM",
+   "IS moyen": 93.79277982899671,
+   "IS écart-type": 104.94894676438693
+  },
+  {
+   "kappaT": 1.0,
+   "stratégie": "AC classique",
+   "IS moyen": 104.78373573432766,
+   "IS écart-type": 116.73027616719871
+  },
+  {
+   "kappaT": 1.0,
+   "stratégie": "AC illiquide",
+   "IS moyen": 97.76446266899744,
+   "IS écart-type": 111.7799946485654
+  },
+  {
+   "kappaT": 1.0,
+   "stratégie": "AC-HMM",
+   "IS moyen": 93.75485073739223,
+   "IS écart-type": 104.21616522296561
+  },
+  {
+   "kappaT": 2.0,
+   "stratégie": "AC classique",
+   "IS moyen": 102.01573320354451,
+   "IS écart-type": 107.07563313053619
+  },
+  {
+   "kappaT": 2.0,
+   "stratégie": "AC illiquide",
+   "IS moyen": 96.55149918749409,
+   "IS écart-type": 106.42879347523656
+  },
+  {
+   "kappaT": 2.0,
+   "stratégie": "AC-HMM",
+   "IS moyen": 93.71407692289675,
+   "IS écart-type": 101.3456916014207
+  },
+  {
+   "kappaT": 4.0,
+   "stratégie": "AC classique",
+   "IS moyen": 103.84798194171059,
+   "IS écart-type": 99.68940164005474
+  },
+  {
+   "kappaT": 4.0,
+   "stratégie": "AC illiquide",
+   "IS moyen": 96.64790635082096,
+   "IS écart-type": 97.18849581729043
+  },
+  {
+   "kappaT": 4.0,
+   "stratégie": "AC-HMM",
+   "IS moyen": 95.19446132540213,
+   "IS écart-type": 95.19687610060642
+  },
+  {
+   "kappaT": 8.0,
+   "stratégie": "AC classique",
+   "IS moyen": 109.33340461471616,
+   "IS écart-type": 97.14906202374216
+  },
+  {
+   "kappaT": 8.0,
+   "stratégie": "AC illiquide",
+   "IS moyen": 101.782501300298,
+   "IS écart-type": 91.72977125522274
+  },
+  {
+   "kappaT": 8.0,
+   "stratégie": "AC-HMM",
+   "IS moyen": 101.51125716190576,
+   "IS écart-type": 91.0338530842494
+  },
+  {
+   "kappaT": NaN,
+   "stratégie": "TWAP",
+   "IS moyen": 107.44399296502621,
+   "IS écart-type": 122.98023591095524
+  },
+  {
+   "kappaT": NaN,
+   "stratégie": "VWAP",
+   "IS moyen": 110.23794815266764,
+   "IS écart-type": 117.70426529021931
+  }
+ ],
+ "robustesse": [
+  {
+   "scénario": "Référence",
+   "TWAP": 107.44399296502621,
+   "AC illiquide": 96.55149918749409,
+   "AC-HMM": 93.71407692289675,
+   "Oracle": 92.72440066319145,
+   "AC-HMM − AC illiquide": -2.8374222645973406,
+   "IC bas": -3.5813525375525854,
+   "IC haut": -2.0934919916420958
+  },
+  {
+   "scénario": "HMM à 2 états",
+   "TWAP": 107.44399296502621,
+   "AC illiquide": 96.55149918749409,
+   "AC-HMM": 93.9084599382345,
+   "Oracle": 92.72440066319145,
+   "AC-HMM − AC illiquide": -2.6430392492596018,
+   "IC bas": -3.346032653289747,
+   "IC haut": -1.9400458452294569
+  },
+  {
+   "scénario": "Marché mal spécifié (Student, AR(1))",
+   "TWAP": 108.39301120628559,
+   "AC illiquide": 95.1080872800249,
+   "AC-HMM": 92.00521410122708,
+   "Oracle": 90.21047240099766,
+   "AC-HMM − AC illiquide": -3.102873178797804,
+   "IC bas": -3.8162116793860292,
+   "IC haut": -2.3895346782095785
+  },
+  {
+   "scénario": "Dérive des régimes ×1.3 (HMM non réestimé)",
+   "TWAP": 113.17139300376314,
+   "AC illiquide": 100.42520271509558,
+   "AC-HMM": 95.45057928361516,
+   "Oracle": 92.6940203620205,
+   "AC-HMM − AC illiquide": -4.974623431480439,
+   "IC bas": -5.835271161954379,
+   "IC haut": -4.113975701006499
+  },
+  {
+   "scénario": "Dérive des régimes ×0.7 (HMM non réestimé)",
+   "TWAP": 103.89182158263115,
+   "AC illiquide": 93.98595338250678,
+   "AC-HMM": 92.80119510597325,
+   "Oracle": 92.24936689610188,
+   "AC-HMM − AC illiquide": -1.1847582765335236,
+   "IC bas": -1.8144381376816507,
+   "IC haut": -0.5550784153853965
+  },
+  {
+   "scénario": "Historique de 20 jours seulement",
+   "TWAP": 107.44399296502621,
+   "AC illiquide": 96.23300906845179,
+   "AC-HMM": 93.72076064569461,
+   "Oracle": 92.72440066319145,
+   "AC-HMM − AC illiquide": -2.512248422757178,
+   "IC bas": -3.2483852821915846,
+   "IC haut": -1.7761115633227718
+  },
+  {
+   "scénario": "Participation max 10 %",
+   "TWAP": 133.4937363265631,
+   "AC illiquide": 119.77434915757746,
+   "AC-HMM": 118.47047541413062,
+   "Oracle": 118.7470068417531,
+   "AC-HMM − AC illiquide": -1.3038737434468526,
+   "IC bas": -1.6913132852972466,
+   "IC haut": -0.9164342015964586
+  },
+  {
+   "scénario": "Participation max 30 %",
+   "TWAP": 106.305328013174,
+   "AC illiquide": 93.0095572952282,
+   "AC-HMM": 89.67137578665314,
+   "Oracle": 88.363505907558,
+   "AC-HMM − AC illiquide": -3.3381815085750848,
+   "IC bas": -4.117636586217265,
+   "IC haut": -2.5587264309329045
+  },
+  {
+   "scénario": "Impact réel 50 % plus fort que prévu",
+   "TWAP": 137.84228743926818,
+   "AC illiquide": 124.43390947194395,
+   "AC-HMM": 120.5632038111997,
+   "Oracle": 119.23424018170253,
+   "AC-HMM − AC illiquide": -3.8707056607442523,
+   "IC bas": -4.708665740061068,
+   "IC haut": -3.0327455814274358
+  }
+ ],
+ "duree_s": 89
+}
