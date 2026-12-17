@@ -34,7 +34,7 @@ Ce projet complète mon stage de recherche EHTP / CRESE / INSEA, qui porte sur l
 
 - **Détection** : le BIC retient 3 régimes ; la croyance prédictive (temps réel) identifie le bon régime dans 81 à 83 % des barres, contre 46 à 60 % pour un HMM gaussien standard.
 - **Frictions** : modéliser fourchette, volume et marché de blocs fait gagner 22 à 33 bps sur les petites valeurs.
-- **Régimes** : l'AC-HMM gagne encore 2 à 3 bps (capitalisation moyenne) et 10 à 16 bps (petite capitalisation) sur l'AC illiquide (t de 5 à 17). Il capte 54 à 79 % du gain de l'oracle et réduit le coût de 8 à 22 % par rapport au TWAP.
+- **Régimes** : l'AC-HMM gagne encore 2 à 3 bps (capitalisation moyenne) et 10 à 16 bps (petite capitalisation) sur l'AC illiquide (t de 5 à 17). Sur les capitalisations moyenne et petite, il capte 54 à 79 % du gain de l'oracle. Toutes tailles confondues, il réduit le coût de 8 à 22 % par rapport au TWAP. L'oracle n'est pas une borne stricte de l'IS moyen : la DP minimise coût et risque, et l'AC-HMM le bat sur la grande capitalisation à 20 % de l'ADV.
 - **Urgence** : en marché illiquide, le coût moyen n'est pas monotone en urgence, car trop de patience laisse un résidu vendu en bloc avec décote.
 - **Robustesse** : le gain reste positif et significatif dans les 9 scénarios (de 1,2 à 5,0 bps).
 
